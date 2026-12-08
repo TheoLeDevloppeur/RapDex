@@ -1,0 +1,85 @@
+/* Polices du design system, servies par l'appli (pas de Google Fonts : marche hors ligne) */
+@import '@fontsource/big-shoulders-display/900';
+@import '@fontsource/schibsted-grotesk/500';
+@import '@fontsource/schibsted-grotesk/700';
+@import '@fontsource/schibsted-grotesk/800';
+@import '@fontsource/martian-mono/400';
+@import '@fontsource/martian-mono/600';
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--nuit);
+  color: var(--papier);
+  font: var(--font-text);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--surligneur);
+  outline-offset: 2px;
+}
+
+/* Typographie commune aux écrans */
+.title {
+  margin: 0;
+  font: var(--font-title);
+  text-transform: uppercase;
+}
+
+.label {
+  margin: 0;
+  font: var(--font-label);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--brume);
+}
+
+.text-small {
+  margin: 0;
+  font: var(--font-text-small);
+  color: var(--brume);
+}
+
+/* Bouton principal (jaune surligneur) */
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-primary);
+  padding: 0 var(--space-xl);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surligneur);
+  box-shadow: 0 4px 0 var(--surligneur-ombre);
+  color: var(--encre);
+  font: var(--font-button);
+  text-decoration: none;
+}
+
+.primary-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--surligneur-ombre);
+}

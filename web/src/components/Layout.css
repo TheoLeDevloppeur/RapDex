@@ -1,0 +1,28 @@
+.layout {
+  min-height: 100dvh;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Laisse la place à la barre de navigation fixe (et à la barre système de l'iPhone) */
+.layout-main {
+  padding: calc(var(--space-xl) + env(safe-area-inset-top)) var(--space-lg)
+    calc(var(--nav-height) + var(--space-xl) + env(safe-area-inset-bottom));
+}
+
+/* En-tête d'écran : étiquette puis titre */
+.screen-header {
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+/* Zone en pointillés pour les écrans encore vides */
+.placeholder {
+  display: grid;
+  gap: var(--space-lg);
+  justify-items: start;
+  padding: var(--space-xl);
+  border: 2px dashed var(--trait);
+  border-radius: var(--radius-lg);
+}

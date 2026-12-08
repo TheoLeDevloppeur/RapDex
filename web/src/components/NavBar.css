@@ -1,0 +1,62 @@
+.navbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 480px;
+  margin: 0 auto;
+  height: calc(var(--nav-height) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--coulisse);
+  border-top: 1px solid var(--trait);
+}
+
+.navbar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: var(--touch-min);
+  color: var(--brume);
+  font: var(--font-label);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.navbar-item.active {
+  color: var(--papier);
+}
+
+/* L'onglet actif est souligné en jaune */
+.navbar-item.active:not(.navbar-add) svg {
+  color: var(--surligneur);
+}
+
+/* Bouton « Ajouter » : pastille jaune qui dépasse de la barre */
+.navbar-add {
+  justify-content: flex-end;
+  gap: 6px;
+  padding-bottom: 8px;
+}
+
+.navbar-add-bubble {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-top: -26px;
+  border-radius: var(--radius-pill);
+  background: var(--surligneur);
+  box-shadow: 0 4px 0 var(--surligneur-ombre), 0 0 0 4px var(--nuit);
+  color: var(--encre);
+}
+
+.navbar-add:active .navbar-add-bubble {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--surligneur-ombre), 0 0 0 4px var(--nuit);
+}

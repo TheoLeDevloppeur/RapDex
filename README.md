@@ -20,6 +20,7 @@ Autres commandes : `npm run web` (version navigateur), `npm run lint`, `npm run 
 - `src/app/` : les écrans (expo-router, un fichier = un écran)
 - `src/` : le reste du code (composants, données, thème)
 - `PLAN.md` : le plan de développement étape par étape
+- `web/` : la version web installable (PWA, React + Vite), avec son propre plan dans `web/PLAN.md`
 
 ## Maquette V1
 
